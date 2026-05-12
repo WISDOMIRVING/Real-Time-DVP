@@ -17,8 +17,8 @@ const timeRanges: TimeRange[] = ['1m', '5m', '15m', '1h', 'all']
   <header class="sticky top-0 z-30 w-full bg-white/80 dark:bg-surface-950/80 backdrop-blur-md border-b border-surface-200/60 dark:border-surface-800/60">
     <div class="px-4 h-16 flex items-center justify-between">
       <div class="flex items-center gap-3">
-        <div class="p-2 bg-primary-600 rounded-lg shadow-lg shadow-primary-600/20">
-          <LayoutDashboard class="text-white" :size="20" />
+        <div class="w-10 h-10 bg-primary-600 rounded-lg shadow-lg shadow-primary-600/20 overflow-hidden border border-primary-500/20">
+          <img src="/logo.png" alt="PulseOps Logo" class="w-full h-full object-cover" />
         </div>
         <div class="hidden sm:block">
           <h1 class="text-lg font-black text-surface-900 dark:text-white tracking-tight">Pulse<span class="text-primary-500">Ops</span></h1>
