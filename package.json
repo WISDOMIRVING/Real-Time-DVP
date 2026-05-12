@@ -1,0 +1,45 @@
+{
+  "name": "real-time-dvp",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "lint:style": "echo 'No style linter configured — install eslint + prettier to enable'",
+    "analyze": "NODE_ENV=production vite build"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.7.0",
+    "@vitejs/plugin-vue": "^6.0.6",
+    "@vue/test-utils": "^2.4.6",
+    "autoprefixer": "^10.5.0",
+    "happy-dom": "^17.4.4",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.19",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12",
+    "vitest": "^3.1.3"
+  },
+  "dependencies": {
+    "@vueuse/core": "^14.3.0",
+    "dayjs": "^1.11.20",
+    "echarts": "^6.0.0",
+    "lucide-vue-next": "^1.0.0",
+    "pinia": "^3.0.4",
+    "rollup-plugin-visualizer": "^7.0.1",
+    "vite-plugin-pwa": "^1.3.0",
+    "vue-echarts": "^8.0.1",
+    "vue-router": "^4.6.4",
+    "zod": "^4.4.3"
+  }
+}
